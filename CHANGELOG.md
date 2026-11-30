@@ -4,6 +4,17 @@ Notable changes to the community-maintained fork are documented here. This proje
 
 ## Unreleased
 
+## 1.7.1 - 2026-11-30
+
+### Fixed
+
+- Restore the original performance comparison by compiling only benchmarks that use APIs shared by both versions of BitsKit.
+
+### Changed
+
+- Run the original performance comparison on .NET 9, .NET 10, and .NET 11, with a separate report for each runtime.
+- Allow the workflow to compare a specific release tag or commit against the original BitsKit.
+
 ## 1.7.0 - 2026-11-21
 
 ### Added

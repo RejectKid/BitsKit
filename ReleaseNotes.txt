@@ -1,3 +1,7 @@
+v1.7.1
+- Restore the original performance regression benchmarks and run them on .NET 9, .NET 10, and .NET 11.
+- Allow the workflow to compare an existing release tag or commit against the original BitsKit.
+
 v1.7.0
 - Add dedicated .NET 9 and .NET 11 library builds, with tests and package validation for both targets.
 - Share backing-field layout, type resolution, and modifier validation between the source generator and analyzer.
